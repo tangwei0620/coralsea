@@ -14,3 +14,10 @@ Desktop.ini
 # 日志与临时
 *.log
 *.tmp
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example
