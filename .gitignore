@@ -1,0 +1,16 @@
+# 操作系统临时文件
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# 编辑器/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 日志与临时
+*.log
+*.tmp

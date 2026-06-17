@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="珊瑚海能碳管理平台 Logo">
+  <defs>
+    <!-- 珊瑚橙→海蓝渐变 -->
+    <linearGradient id="coralGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF6B6B"/>
+      <stop offset="100%" stop-color="#1BA39C"/>
+    </linearGradient>
+    <linearGradient id="waveGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1BA39C"/>
+      <stop offset="100%" stop-color="#0A3D62"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 珊瑚树枝主体（分叉造型） -->
+  <g fill="none" stroke="url(#coralGradient)" stroke-width="3.2" stroke-linecap="round">
+    <!-- 主干 -->
+    <path d="M32 52 L32 34"/>
+    <!-- 左侧分叉 -->
+    <path d="M32 38 L24 30"/>
+    <path d="M24 30 L18 24"/>
+    <path d="M24 30 L22 20"/>
+    <!-- 右侧分叉 -->
+    <path d="M32 38 L40 30"/>
+    <path d="M40 30 L46 24"/>
+    <path d="M40 30 L42 20"/>
+    <!-- 顶部 -->
+    <path d="M32 34 L32 26"/>
+    <path d="M32 26 L28 20"/>
+    <path d="M32 26 L36 20"/>
+  </g>
+
+  <!-- 珊瑚顶端圆点（珊瑚虫意象） -->
+  <g fill="url(#coralGradient)">
+    <circle cx="18" cy="24" r="2.6"/>
+    <circle cx="22" cy="20" r="2.6"/>
+    <circle cx="28" cy="20" r="2.6"/>
+    <circle cx="32" cy="26" r="2.6"/>
+    <circle cx="36" cy="20" r="2.6"/>
+    <circle cx="42" cy="20" r="2.6"/>
+    <circle cx="46" cy="24" r="2.6"/>
+  </g>
+
+  <!-- 海浪线条（底部） -->
+  <g fill="none" stroke="url(#waveGradient)" stroke-width="2.4" stroke-linecap="round">
+    <path d="M6 56 Q16 50 26 56 T46 56 T62 56"/>
+  </g>
+</svg>
